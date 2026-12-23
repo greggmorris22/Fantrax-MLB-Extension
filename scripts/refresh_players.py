@@ -381,15 +381,15 @@ def match_fangraphs_ids(fantrax, mlb, mlb_ids, old, fixes, sfbb_fg, fg_by_mlb, p
         pid = mlb_ids.get(fid)
         listed = by_name.get((simplify(p['name']), mlb.org(p['team'])), {})
         before = old.get(fid, {})
-        fg = fg_by_mlb.get(pid) or fixes.get(fid) or sfbb_fg.get(pid)
+        fg = fg_by_mlb.get(pid) or fixes.get(fid)
+        if not fg and FG_ID_PATTERN.match(before.get('fgId', '')) and (before.get('mlbId') or None) == pid:
+            # Keep the one we had, unless it's a big-league ID on a player who
+            # never reached the majors (a sign it's an old namesake's)
+            if before['fgId'].startswith('sa') or mlb.people.get(pid, {}).get('debuted'):
+                fg = before['fgId']
         if not fg and mlb.org(p['team']) and len(listed) == 1:
             fg = next(iter(listed.values()))
-        if not fg and FG_ID_PATTERN.match(before.get('fgId', '')) and (before.get('mlbId') or None) == pid:
-            # Keep the old one unless it belongs to someone else, or is a
-            # big-league ID on a player who never reached the majors
-            debuted = mlb.people.get(pid, {}).get('debuted')
-            if before['fgId'].startswith('sa') or debuted:
-                fg = before['fgId']
+        fg = fg or sfbb_fg.get(pid)
         if fg and owner.get(fg, pid) != pid:
             fg = None
         result[fid] = fg or ''
