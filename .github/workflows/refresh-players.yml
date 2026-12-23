@@ -1,0 +1,81 @@
+name: Refresh player list
+
+on:
+  schedule:
+    - cron: "20 10 * * *" # every day, 10:20 UTC (early morning in the US)
+  workflow_dispatch: # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: refresh-players
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      REFRESH_WARNINGS: ${{ github.workspace }}/../refresh-warnings.txt
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check the matching rules
+        run: python -m unittest discover -s tests
+
+      - name: Rebuild the list
+        env:
+          FANTRAX_API_KEY: ${{ secrets.FANTRAX_API_KEY }}
+        # Mondays, and runs started by hand, also refresh the Fangraphs IDs
+        run: python scripts/refresh_players.py ${{ github.event_name == 'workflow_dispatch' && '--fangraphs --deep' || '' }}
+
+      - name: Publish the new list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/player_map.csv
+          git diff --cached --quiet && echo "No changes today." && exit 0
+          git commit -m "Refresh player list"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Test a few links
+        run: python scripts/check_links.py
+
+      # One open issue at a time, so a long outage doesn't flood the inbox
+      - name: Report problems
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          JOB_STATUS: ${{ job.status }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          title="Player list refresh needs attention"
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ "$JOB_STATUS" = "success" ] && [ ! -s "$REFRESH_WARNINGS" ]; then
+            if [ -n "$open" ]; then
+              # Fangraphs is only tried on Mondays, so a quiet weekday doesn't prove it's fixed
+              if [ "$(date -u +%u)" = "1" ] || [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+                gh issue close "$open" --repo "$GITHUB_REPOSITORY" --comment "Working again: $RUN_URL"
+              fi
+            fi
+            exit 0
+          fi
+          {
+            echo "The refresh had a problem. People keep the last good list in the meantime."
+            echo
+            cat "$REFRESH_WARNINGS" 2>/dev/null || echo "- The run stopped early. The details are in the run log."
+            echo
+            echo "Run: $RUN_URL"
+          } > body.md
+          if [ -z "$open" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --assignee "$OWNER" --body-file body.md
+          fi

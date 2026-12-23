@@ -44,4 +44,4 @@ git push -u origin main
 
 ## 4. Automation Complete
 
-After doing this, the repository will be live on GitHub. The GitHub Actions workflow we created (`.github/workflows/update_player_map.yml`) will automatically run every Tuesday at 12:00 AM UTC (Monday evening in the US) to fetch the latest player database and update the extension for you.
+After doing this, the repository will be live on GitHub. `.github/workflows/refresh-players.yml` rebuilds the player list every day. It needs the `FANTRAX_API_KEY` secret described in the README.
