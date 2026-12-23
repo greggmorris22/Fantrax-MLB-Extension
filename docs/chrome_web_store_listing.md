@@ -1,6 +1,6 @@
 # Chrome Web Store: copy-paste answers
 
-Everything the developer dashboard asks for, in the order it asks. Upload file: `Player_Linker_for_Fantrax_v5.6.zip`.
+Everything the developer dashboard asks for, in the order it asks. Upload file: `Player_Linker_for_Fantrax_v1.0.zip`.
 
 ## Store listing tab
 
@@ -15,11 +15,11 @@ How it works
 - Click a logo to open that player's page. Prospects go to their minor league pages.
 
 Also
-- Hides Fantrax's ad boxes so the roster is easier to read.
+- Hides the ad boxes on Fantrax pages so your roster is easier to read.
 - The player ID list updates itself in the background every few hours, so new call-ups get links without reinstalling.
 
 Privacy
-The extension collects no data. It only reads player names already shown on Fantrax pages, inside your browser.
+The extension reads player names and IDs shown on Fantrax pages so it can add the links. This happens inside your browser. Nothing it reads is saved, sent or shared.
 
 Not affiliated with or endorsed by Fantrax, Fangraphs, MLB, Sports Reference or Prospect Savant.
 ```
@@ -39,7 +39,7 @@ Not affiliated with or endorsed by Fantrax, Fangraphs, MLB, Sports Reference or 
 **Single purpose description:**
 
 ```
-Adds links to each player's Fangraphs, Baseball Savant, Baseball-Reference and Prospect Savant pages next to player names on Fantrax.
+Makes Fantrax player pages easier to use for fantasy baseball: adds links to each player's Fangraphs, Baseball Savant, Baseball-Reference and Prospect Savant pages next to their name, and hides the ad boxes around the player lists.
 ```
 
 **Permission justifications:**
@@ -47,11 +47,11 @@ Adds links to each player's Fangraphs, Baseball Savant, Baseball-Reference and P
 - **storage:** `Saves the downloaded list of player IDs on the user's computer so links can be added without downloading the list on every page load.`
 - **alarms:** `Refreshes the player ID list every 6 hours, and retries a minute later if a download fails, so new players get links without reinstalling the extension.`
 - **Host permission (raw.githubusercontent.com/greggmorris22/\*):** `Downloads the public player ID list (a CSV file) from the extension's own GitHub repository. No user data is sent.`
-- **Content script on fantrax.com** (shows up as a host permission): `Reads player names and IDs already shown on Fantrax pages so it can place the right links next to them, and hides ad boxes. Runs only on fantrax.com.`
+- **Content script on fantrax.com** (shows up as a host permission): `Reads player names and IDs already shown on Fantrax pages so it can place the right links next to them, and hides the ad boxes on those pages. Runs only on fantrax.com.`
 
 **Are you using remote code?** No, I am not using remote code. (The downloaded file is a data list, not code.)
 
-**Data usage:** check none of the boxes. Then check all three certifications:
+**Data usage:** check **Website content** only, because the extension reads player names from Fantrax pages (Google counts this even though nothing leaves the browser). Leave the other boxes empty. Then check all three certifications:
 - I do not sell or transfer user data to third parties, outside of the approved use cases
 - I do not use or transfer user data for purposes that are unrelated to my item's single purpose
 - I do not use or transfer user data to determine creditworthiness or for lending purposes

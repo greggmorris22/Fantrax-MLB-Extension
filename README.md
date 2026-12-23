@@ -11,6 +11,9 @@ This extension adds links to Fangraphs, Baseball Savant, Baseball-Reference and 
 - Automatically handles name variations and dynamic page updates.
 - Hides Fantrax's ad boxes (banners, side ads and the video ad).
 
+## Versions
+Version 1.0 is the first Chrome Web Store release. The 5.x and earlier numbers in the Git history were personal versions from before publishing.
+
 ## Installation
 1. Open Google Chrome.
 2. Navigate to `chrome://extensions/`.
@@ -43,6 +46,6 @@ If you haven't linked this folder to GitHub yet:
 - `styles.css`: Styling for the link circles.
 - `data/player_map.csv`: The current local copy of player data.
 - `scripts/update_db.py`: The underlying sync logic.
-- `popup.html` and `popup.js`: Extension popup for status, legend and version number.
+- `popup.html` and `popup.js`: Extension popup for status (how many players are loaded), legend and version number.
 - `PRIVACY.md`: Privacy policy linked from the Chrome Web Store listing.
 - `docs/chrome_web_store_listing.md`: Copy-paste answers for the Chrome Web Store dashboard.
