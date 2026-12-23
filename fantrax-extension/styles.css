@@ -163,6 +163,12 @@
   flex-wrap: nowrap !important;
 }
 
+/* Widen the player column so names + link icon clear the action buttons */
+.i-table:has(.fantrax-linker-links) .i-table__cell--sticky-left {
+  width: 26.6rem !important; /* Fantrax default is 22.6rem */
+  min-width: 26.6rem !important;
+}
+
 /* ------------------------------------------------------------
  * 5. HIDE FANTRAX ADS
  * ------------------------------------------------------------
