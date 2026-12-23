@@ -18,14 +18,21 @@ This extension adds links to Fangraphs, Baseball Savant, Baseball-Reference and 
 4. Click **Load unpacked**.
 5. Select the `fantrax-extension` folder in this project directory.
 
-## Database Updates and Cloud Syncing
+## How the player list stays current
 
-To update the player database used by this extension:
-1. Ensure your master database is located at: `C:\Users\gregg\Documents\Vibecoding\Baseball_Player_ID_Database\Baseball_Player_ID_Database.csv`
-2. Run `py scripts\update_db.py` from the project root to rebuild `data/player_map.csv` from the master file. It also asks MLB's stats site (statsapi.mlb.com) which players still have rookie eligibility (no more than 130 MLB at-bats and 50 MLB innings), which decides who gets the Prospect Savant link. To refresh just that rookie column during the season, run `py scripts\update_db.py --rookies-only`.
-3. Commit and push `data/player_map.csv` to the `main` branch on GitHub. It must stay at the repo root, since that is the address the extension downloads from.
-   
-Note: Other users will automatically receive the latest data within 6 hours (or after refreshing the extension) without needing to update the extension's files manually.
+GitHub rebuilds `data/player_map.csv` every day with `scripts/refresh_players.py` (see `.github/workflows/refresh-players.yml`). Everyone's extension downloads the new list within 6 hours. Nothing has to run on your computer.
+
+- **Players and Fantrax IDs** come from Fantrax's full player list.
+- **MLB IDs** come from MLB's stats site, matched on name, organization and pitcher/hitter. They drive the Baseball Savant, Baseball-Reference and Prospect Savant links.
+- **Fangraphs IDs** come from Fangraphs' stat tables, which list the MLB ID next to their own. These refresh on Mondays.
+- If the script can't tell which of several same-name players is meant, it leaves the ID blank and the extension shows a Fangraphs name search.
+- If a rebuild looks wrong (for example, many players vanish), the old list stays. GitHub then opens an issue titled "Player list refresh needs attention", which emails you.
+
+**Setup:** the refresh needs a Fantrax API key saved as a repository secret named `FANTRAX_API_KEY` (Settings > Secrets and variables > Actions). Never put the key in a file here, because this repository is public.
+
+**Refresh now:** Actions tab > Refresh player list > Run workflow.
+
+**Fix one player's Fangraphs link:** add the player to `data/fangraphs_id_fixes.csv`. It is used when Fangraphs' own tables don't have the player.
 
 ## Cloud Hosting (GitHub)
 
@@ -42,7 +49,8 @@ If you haven't linked this folder to GitHub yet:
 - `content.js`: Main logic for detecting players and injecting links.
 - `styles.css`: Styling for the link circles.
 - `data/player_map.csv`: The current local copy of player data.
-- `scripts/update_db.py`: The underlying sync logic.
+- `scripts/refresh_players.py`: Rebuilds the player list. `scripts/check_links.py` tests a few links after each rebuild.
+- `tests/`: Checks for the player matching rules.
 - `popup.html` and `popup.js`: Extension popup for status, legend and version number.
 - `PRIVACY.md`: Privacy policy linked from the Chrome Web Store listing.
 - `docs/chrome_web_store_listing.md`: Copy-paste answers for the Chrome Web Store dashboard.
