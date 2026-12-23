@@ -169,6 +169,26 @@
   min-width: 26.6rem !important;
 }
 
+/* League home page (Player News and Injuries boxes): the name column is
+ * narrow, so shorten long names with "..." and keep the link button at
+ * the end, clear of the news text. Fantrax adds "expand" to a row when
+ * it's opened and moves the text below, so open rows show the full name. */
+league-home-players-content ._scorer-col-width {
+  min-width: 0 !important; /* Same column width on every row */
+}
+
+league-home-players-content .flextable__row:not(.expand) :is(scorer, .scorer__info, .scorer__info__name) {
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+league-home-players-content .flextable__row:not(.expand) .scorer__info__name a:not(.fantrax-linker-circle) {
+  flex-shrink: 1 !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
 /* ------------------------------------------------------------
  * 5. HIDE FANTRAX ADS
  * ------------------------------------------------------------
