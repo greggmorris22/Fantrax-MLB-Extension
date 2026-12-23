@@ -24,7 +24,7 @@ The extension reads player names and IDs shown on Fantrax pages so it can add th
 Not affiliated with or endorsed by Fantrax, Fangraphs, MLB, Sports Reference or Prospect Savant.
 ```
 
-**Category:** Sports
+**Category:** Entertainment (Google's category for sports fans)
 **Language:** English (United States)
 
 **Graphics:**
@@ -46,8 +46,7 @@ Makes Fantrax player pages easier to use for fantasy baseball: adds links to eac
 
 - **storage:** `Saves the downloaded list of player IDs on the user's computer so links can be added without downloading the list on every page load.`
 - **alarms:** `Refreshes the player ID list every 6 hours, and retries a minute later if a download fails, so new players get links without reinstalling the extension.`
-- **Host permission (raw.githubusercontent.com/greggmorris22/\*):** `Downloads the public player ID list (a CSV file) from the extension's own GitHub repository. No user data is sent.`
-- **Content script on fantrax.com** (shows up as a host permission): `Reads player names and IDs already shown on Fantrax pages so it can place the right links next to them, and hides the ad boxes on those pages. Runs only on fantrax.com.`
+- **Host permission** (one box covers both sites): `raw.githubusercontent.com/greggmorris22: downloads the public player ID list (a CSV data file) from the extension's own GitHub repository. No user data is sent. fantrax.com: reads player names and IDs already shown on Fantrax pages so it can place the right links next to them, and hides the ad boxes on those pages. Runs only on fantrax.com.`
 
 **Are you using remote code?** No, I am not using remote code. (The downloaded file is a data list, not code.)
 
