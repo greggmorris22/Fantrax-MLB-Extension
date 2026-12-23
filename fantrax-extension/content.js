@@ -252,9 +252,12 @@ function processPage() {
 // This builds the actual clickable diamond/circle icons and physical
 // HTML tags, and pushes them directly into the Fantrax webpage UI.
 function injectLinks(element, data) {
-    // Determine the tray if it already exists (though caller handles removal now)
-    const parent = element.parentElement;
-    if (parent.querySelector('.fantrax-linker-links')) return;
+    // One button per player is enough. Fantrax sometimes links the same
+    // player twice in one spot (photo and name), so skip the repeat, but
+    // let different players in the same line each get their own button.
+    const playerKey = data.mlbam || data.fg || data.name;
+    const nearby = element.parentElement.querySelectorAll('.fantrax-linker-links');
+    if ([...nearby].some(links => links.dataset.player === playerKey)) return;
     
     // Create our wrapper span. It shows one small link button, and
     // hovering it pops out a menu with the site logos. Keeping just
@@ -262,6 +265,7 @@ function injectLinks(element, data) {
     // logos over the Age column.
     const container = document.createElement('span');
     container.className = 'fantrax-linker-links';
+    container.dataset.player = playerKey;
 
     const trigger = document.createElement('span');
     trigger.className = 'fantrax-linker-trigger';
