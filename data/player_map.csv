@@ -1036,7 +1036,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 0420n,661527,21045,Seth Martinez,(N/A),RP,
 0420t,670090,20010,Wyatt Mills,ARI,RP,1
 0421a,669001,sa3011493,J.C. Flowers,(N/A),RP,1
-0421c,669450,19458,Cooper Hummel,CHC,RF,
+0421c,669450,19458,Cooper Hummel,(N/A),RF,
 0421i,667498,19191,Robert Dugger,(N/A),SP,
 0421j,663986,19932,Trevor Stephan,(N/A),RP,
 0421k,670102,20548,Bowden Francis,TOR,SP,
@@ -1636,7 +1636,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 04psq,681806,24933,Andrew Wantz,(N/A),RP,
 04psr,681807,24934,David Fry,(N/A),RF,
 04pst,680776,24617,Jarren Duran,SD,LF,
-04psu,681546,24770,James Outman,(N/A),CF,
+04psu,681546,24770,James Outman,STL,CF,
 04psv,621051,20353,Steven Wilson,KC,RP,
 04psx,663503,sa3007822,Elih Marrero,(N/A),C,1
 04pt2,663457,21454,Lars Nootbaar,ARI,LF,
