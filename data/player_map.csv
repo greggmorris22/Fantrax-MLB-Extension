@@ -3021,7 +3021,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 05u6j,803544,sa3037853,Wes Mendes,HOU,SP,1
 05u6k,800632,sa3045030,Dean West,TOR,CF,1
 05u6l,806981,sa3021081,Luis Almeyda,BAL,3B,1
-05u6o,687122,sa3025519,Sam Highfill,PHI,SP,1
+05u6o,687122,sa3025519,Sam Highfill,PHI,RP,1
 05u6p,676428,30133,Brant Hurter,DET,RP,
 05u6q,693645,32095,Cam Schlittler,NYY,SP,
 05u6r,688107,29812,Robert Gasser,MIL,SP,
@@ -3582,7 +3582,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 05yiu,702995,sa3023167,Antonio Anderson,BOS,3B,1
 05yiv,803141,sa3025220,Teddy McGraw,SEA,RP,1
 05yix,702693,sa3018399,Jaison Chourio,CLE,CF,1
-05yiy,703191,sa3018425,Yilber Herrera,MIN,3B,1
+05yiy,703191,sa3018425,Yilber Herrera,MIN,2B,1
 05yiz,703199,sa3018431,Adan Sanchez,(N/A),C,1
 05yj0,801403,33482,Chase Dollander,COL,SP,
 05yj1,694384,33189,Nolan Schanuel,LAA,1B,
@@ -3695,7 +3695,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 060fy,800232,sa3018482,Luis Baez,(N/A),LF,1
 060g0,692646,sa3015962,Pedro Rodriguez,NYY,RP,1
 060g1,695372,sa3022600,Jake Gelof,LAD,3B,1
-060g5,700243,sa3025195,Payton Green,MIA,SS,1
+060g5,700243,sa3025195,Payton Green,MIA,2B,1
 060g6,702309,sa3033858,Hunter Hines,WSH,1B,1
 060gc,694033,sa3016244,Yarison Ruiz,(N/A),RP,1
 060gd,687273,33851,Quinn Mathews,STL,SP,1
@@ -4533,7 +4533,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 066k3,805834,sa3019906,Javier Vaz,KC,DH,1
 066k5,702034,sa3020180,Ike Buxton,(N/A),RP,1
 066k6,703632,sa3020007,Nomar Diaz,(N/A),C,1
-066k7,692222,sa3019998,Jose Izarra,LAD,2B,1
+066k7,692222,sa3019998,Jose Izarra,LAD,SS,1
 066kw,700933,sa3029417,Chris Cortez,LAA,RP,1
 066kx,703602,sa3031465,Jalin Flores,STL,SS,1
 066ky,701220,sa3026327,Daniel Avitia,CHC,RP,1
@@ -4843,7 +4843,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06ako,806869,sa3021061,Pedro Catuy,ARI,LF,1
 06akp,808004,sa3021137,Anielson Buten,CIN,2B,1
 06akq,807968,sa3021761,David Matoma,PIT,RP,1
-06akr,807999,sa3021135,David Guzman,TOR,RF,1
+06akr,807999,sa3021135,David Guzman,TOR,LF,1
 06aks,808380,sa3021262,Yosneiker Rivas,SF,2B,1
 06akt,807636,sa3023599,Dominic Scheffler,CIN,RP,1
 06aku,808039,sa3021154,Eduardo Perez,HOU,DH,1
@@ -4946,7 +4946,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06bj4,808113,sa3021178,Anyelo Marquez,LAA,2B,1
 06bj5,808685,sa3021293,Jose Paulino,(N/A),CF,1
 06bj6,808693,sa3021298,Daniel Lopez,KC,CF,1
-06bj7,808529,sa3021282,Osvaldo Heredia,MIA,CF,1
+06bj7,808529,sa3021282,Osvaldo Heredia,MIA,RP,1
 06bj8,808544,sa3021285,Joseph Tailor,(N/A),2B,1
 06bja,809779,sa3021311,Anthony Tandron,SF,1B,1
 06bkt,702129,sa3017550,Alex Pham,MIA,RP,1
@@ -5565,7 +5565,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06hn6,813860,sa3022487,Charlie Pagliarini,SEA,2B,1
 06hn7,815318,sa3022914,Josh Harlow,CLE,RP,1
 06hn8,811319,sa3022909,Riley Frey,ATL,RP,1
-06hn9,814309,sa3076274,Spencer Green,LAD,SP,1
+06hn9,814309,sa3076274,Spencer Green,LAD,RP,1
 06hna,814702,sa3023600,Adler Cecil,SD,SP,1
 06hnb,804523,sa3023253,Casey Steward,PHI,SP,1
 06hnc,685290,sa3023203,Diego Barrera,ATH,RP,1
@@ -6016,7 +6016,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06klh,820960,sa3024081,Kifraidy Encarnacion,MIA,RP,1
 06kli,820966,sa3023693,Estarlin Francisco,(N/A),RP,1
 06klj,820961,sa3024543,Gerinton Mendez,MIA,SP,1
-06kll,820949,sa3024236,Abraham Hernandez,MIA,SP,1
+06kll,820949,sa3024236,Abraham Hernandez,MIA,RP,1
 06klm,821821,sa3024783,Edelvis Perez,CLE,SP,1
 06kln,821061,sa3024088,Irwin Ramirez,PIT,SP,1
 06kqz,815313,sa3027910,Chase Brunson,WSH,CF,1
@@ -6305,7 +6305,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06mms,808235,sa3021209,Carlos Tavares,WSH,1B,1
 06mmt,821073,sa3023751,Jirvin Morillo,CIN,C,1
 06mmu,814252,sa3021041,Sandy Ozuna,COL,SP,1
-06mmw,808223,sa3021203,Javier Herrera,LAD,LF,1
+06mmw,808223,sa3021203,Javier Herrera,LAD,2B,1
 06mmx,821181,sa3024329,Juneiker Caceres,CLE,RF,1
 06mmy,821018,sa3024119,Alexi Quiroz,HOU,C,1
 06mmz,807947,sa3021498,Roberto Medina,TB,RP,1
@@ -6708,7 +6708,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06qiz,828601,sa3066825,Francesco Barbieri,(N/A),CF,1
 06qj1,686617,sa3067442,Christian Fagnant,WSH,C,1
 06qj2,695037,sa3067101,JBriell Easley,TEX,RP,1
-06qj3,815152,sa3025187,Theo Hardy,TEX,SS,1
+06qj3,815152,sa3025187,Theo Hardy,TEX,2B,1
 06qj4,695511,sa3067452,Grant Cherry,(N/A),RP,1
 06qj5,699560,sa3067414,Josh Sanders,TEX,RP,1
 06qj6,828600,sa3067285,Hayden Gilliland,LAD,C,1
@@ -6851,7 +6851,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06qov,828508,sa3067422,Bryce Alewine,DET,RP,1
 06qow,824613,sa3025352,Cole Tolbert,BOS,SP,1
 06qox,695421,sa3042417,Ryan Slater,SF,RP,1
-06qoy,803630,sa3067395,Jalen Hairston,CIN,3B,1
+06qoy,803630,sa3067395,Jalen Hairston,CIN,RF,1
 06qoz,694964,sa3034262,Gus Hughes,WSH,RP,1
 06qp0,821431,sa3068785,Thomas Mangus,CHC,RP,1
 06qp1,828510,sa3067087,Matt Tiberia,SEA,SP,1
@@ -6925,7 +6925,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06qrp,823801,sa3042645,Tanner Smith,BAL,RP,1
 06qrq,828319,sa3025270,Marshall Toole,TB,LF,1
 06qrr,810070,sa3031647,Hayden Frank,(N/A),RP,1
-06qrs,825099,sa3033794,Thomas Higgins Jr.,SEA,SP,1
+06qrs,825099,sa3033794,Thomas Higgins Jr.,SEA,RP,1
 06qrt,827613,sa3067337,Derek Datil,TB,LF,1
 06qru,828497,sa3039760,Cole Peschl,MIN,SP,1
 06qrv,826928,sa3067044,Owen Carey,ATL,RF,1
@@ -6951,7 +6951,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06qsn,813796,sa3025660,Preston Howey,DET,RP,1
 06qso,827635,sa3027439,Alex Bouchard,BOS,SP,1
 06qsp,826545,sa3025268,Brendan Durfee,SD,C,1
-06qsq,809719,sa3025258,Austin Green,NYY,2B,1
+06qsq,809719,sa3025258,Austin Green,NYY,1B,1
 06qsr,694318,sa3025241,Austin St. Laurent,SEA,2B,1
 06qss,700987,sa3041702,Ryan Schiefer,CHW,SP,1
 06qst,701540,sa3025310,J.R. Freethy,TOR,2B,1
@@ -7118,7 +7118,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06qyw,680729,31751,Garrett McDaniels,HOU,RP,1
 06qz8,828173,sa3069257,Slater de Brun,TB,CF,1
 06qz9,826209,sa3069259,Aaron Watson,CIN,SP,1
-06qza,821252,sa3023940,Roybert Herrera,NYM,1B,1
+06qza,821252,sa3023940,Roybert Herrera,NYM,3B,1
 06qzb,821772,sa3023974,Jorge Rodriguez,BOS,C,1
 06qzc,821253,sa3024254,Enderson Mercado,MIL,SP,1
 06qzd,821172,sa3024778,Lukas Gonzalez,MIL,RP,1
@@ -7148,7 +7148,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06r0d,683510,sa3009993,Henry Gomez,(N/A),RP,1
 06r0e,811607,sa3068171,Omar Bustamante,DET,C,1
 06r0f,829462,sa3069120,Aleiman Cruz,DET,SP,1
-06r0g,829458,sa3077426,Luis Gutierrez,KC,SS,1
+06r0g,829458,sa3077426,Luis Gutierrez,KC,2B,1
 06r0h,807848,sa3068589,Yuhi Sako,(N/A),RP,1
 06r0i,829459,sa3068473,Ruben Medina,(N/A),RP,1
 06r0k,679304,,Reid Birlingmair,(N/A),SP,1
@@ -7163,7 +7163,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06r18,821245,sa3024093,Rubens Romero,PIT,RP,1
 06r19,821068,sa3023836,Adrian Aray,(N/A),SP,1
 06r1a,821007,sa3068680,Angel Soriano,PIT,SP,1
-06r1b,821259,sa3024132,Angel Gonzalez,MIL,LF,1
+06r1b,821259,sa3024132,Angel Gonzalez,MIL,1B,1
 06r1c,821108,sa3023926,Santiago Ustariz,CLE,LF,1
 06r1d,821093,sa3023838,Delni Uribe,(N/A),SP,1
 06r1e,823727,sa3024380,Carlos Garces,CLE,LF,1
@@ -7186,7 +7186,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06r20,825763,,James Nunnallee,(N/A),CF,1
 06r22,679622,,Ryan Langford,(N/A),RP,1
 06r23,699613,sa3017820,Houston Harding,LAA,RP,1
-06r2a,806879,sa3067383,Anhuar Garcia,CHC,SP,1
+06r2a,806879,sa3067383,Anhuar Garcia,CHC,RP,1
 06r2n,820939,sa3024310,Santiago Ramos,(N/A),C,1
 06r2o,821495,sa3024341,Alonso Gallegos,(N/A),SS,1
 06r2p,811573,sa3039548,Myles Patton,BOS,SP,1
@@ -7365,7 +7365,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06rgq,800276,sa3018494,Juan Villavicencio,PHI,SS,1
 06rgr,808282,sa3021230,Victor Cardoza,PHI,CF,1
 06rgs,699129,sa3016033,Dikember Sanchez,(N/A),RP,1
-06rgt,808286,sa3021231,Cristian Jauregui,PIT,LF,1
+06rgt,808286,sa3021231,Cristian Jauregui,PIT,RF,1
 06rgu,808370,,Luis Martinez,(N/A),1B,1
 06rgw,825646,sa3067129,Juan Sanchez,TOR,3B,1
 06rh0,829075,sa3067699,Hiverson Lopez,CLE,DH,1
@@ -7543,7 +7543,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06rnu,829949,sa3067801,Sebastian Blanco,COL,SS,1
 06rnv,829712,sa3067720,Gabriel Rodriguez,PIT,CF,1
 06rnw,829055,sa3068523,Eliomar Garces,TB,SS,1
-06rnx,829731,sa3067728,Luis Garcia,CLE,SS,1
+06rnx,829731,sa3067728,Luis Garcia,CLE,2B,1
 06rny,800019,sa3018313,Brayan Romero,(N/A),SP,1
 06rnz,810982,sa3021808,Rayven Antonio,ATL,SP,1
 06ro0,802539,sa3067454,Andrew Carson,(N/A),RP,1
@@ -7663,7 +7663,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06rsy,829739,sa3068689,Mayki De La Rosa,ARI,LF,1
 06rsz,829793,sa3067751,Isais Chavez,(N/A),C,1
 06rt0,827414,sa3076540,Deivis Velasquez,PHI,C,1
-06rt1,829890,sa3067782,Isaac Garcia,CIN,LF,1
+06rt1,829890,sa3067782,Isaac Garcia,CIN,1B,1
 06rt2,830007,sa3068123,Yordan Rodriguez,NYM,RP,1
 06rt3,829935,sa3068486,Christopher Cordero,BOS,RP,1
 06rt4,829789,sa3068351,Josh Perez,CLE,SP,1
@@ -8170,7 +8170,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06ux0,825751,sa3024891,Gerardo Lopez,PHI,SP,1
 06ux2,830040,sa3067836,Frank Mieses,CHW,CF,1
 06ux5,808374,sa3022135,Javier Gonzalez,BAL,RP,1
-06ux6,802243,sa3018626,Jaiker Garcia,PIT,RP,1
+06ux6,802243,sa3018626,Jaiker Garcia,PIT,SP,1
 06ux7,815218,sa3024072,Alexander Fuentes,SF,SP,1
 06ux8,693812,sa3016242,Marlon Franco,(N/A),RP,1
 06ux9,808333,sa3021526,Dariel Francia,PIT,RP,1
@@ -8245,7 +8245,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06v2x,831981,sa3068377,Jose De La Rosa,SF,RP,1
 06v2y,,,Jose De La Cruz,(N/A),1B,
 06v2z,821011,sa3024547,Luis Andujar,BAL,RP,1
-06v30,806919,sa3022196,Jose Gonzalez,NYM,RF,1
+06v30,806919,sa3022196,Jose Gonzalez,NYM,LF,1
 06v31,808240,sa3021214,Antonio Pimentel,PIT,LF,1
 06v32,823882,sa3067644,Samuell Sanchez,DET,CF,1
 06v35,830469,sa3068633,Freddy Contreras,KC,SP,1
@@ -8408,7 +8408,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06yuy,,,Jordin Griffin,(N/A),LF,
 06yuz,,,Dylan Seward,(N/A),SS,
 06yvu,808911,sa3040703,Grant Richardson,ATH,SP,1
-06yvz,829083,sa3068468,Deiry Gonzalez,PHI,SP,1
+06yvz,829083,sa3068468,Deiry Gonzalez,PHI,RP,1
 06yw0,823990,sa3043592,Zane Taylor,ATH,SP,1
 06yw1,823918,sa3045036,Kyle West,NYY,1B,1
 06yw2,802517,sa3076280,Sam White,TOR,1B,1
@@ -8703,7 +8703,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06zfr,700582,sa3029515,Gabe Craig,PHI,RP,1
 06zg0,695539,sa3077845,Tyler Dietz,SD,RP,1
 06zg1,805145,sa3076411,Jake Bold,SD,1B,1
-06zg3,806016,sa3076333,Aaron Graeber,LAA,RF,1
+06zg3,806016,sa3076333,Aaron Graeber,LAA,LF,1
 06zg4,695640,sa3076365,Colby Frieda,WSH,RP,1
 06zg5,833413,sa3076047,Nick Falter,SD,RP,1
 06zgd,835236,sa3076048,Brandon Langley,SD,RP,1
@@ -8729,7 +8729,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 06zhc,806121,sa3033740,Mac Heuer,NYY,SP,1
 06zhd,833439,sa3031567,Peyton Fosher,MIA,RP,1
 06zhe,830894,sa3059768,Carson Laws,MIA,RP,1
-06zhf,803811,sa3033938,Josh Hogue,MIA,RF,1
+06zhf,803811,sa3033938,Josh Hogue,MIA,1B,1
 06zi1,821340,sa3059884,Zack Mack,NYM,RP,1
 06zi2,804944,sa3036600,Jackson Lovich,NYY,SS,1
 06zi3,823817,sa3037531,Jake McCutcheon,MIA,LF,1
@@ -8812,7 +8812,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 070bn,702671,sa3029880,Alton Davis II,LAA,SP,1
 070bo,805590,sa3039377,Dylan Palmer,PIT,2B,1
 070bp,835375,sa3069384,Jacob Johnson,TEX,SP,1
-070bq,703683,sa3034507,Luke Jackson,TB,RP,1
+070bq,703683,sa3034507,Luke Jackson,TB,SP,1
 070br,834900,sa3069386,Barrett Morgan,BOS,SP,1
 070bt,834722,sa3030040,Holden deJong,BAL,SP,1
 070bu,834620,sa3069246,CJ Hughes,MIL,SS,1
@@ -8844,7 +8844,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 070d1,804751,sa3040124,Logan Poteet,CHC,C,1
 070d2,835024,sa3035569,Connor Knox,CHC,SP,1
 070d3,836085,sa3069407,Ryan Heppner,ATL,RP,1
-070d4,836074,sa3059549,Riely Hunsaker,CHC,SP,1
+070d4,836074,sa3059549,Riely Hunsaker,CHC,RP,1
 070d5,833410,sa3069167,Denton Biller,BAL,SP,1
 070d8,801954,sa3026106,Beau Ankeney,DET,1B,1
 070db,831572,sa3069199,Carson Fischer,WSH,SP,1
@@ -8930,7 +8930,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 072bn,802372,sa3075729,Griffin Green,CIN,RP,1
 072bo,826935,sa3033345,Jacob Hartlaub,TB,RP,1
 072bp,702630,sa3033183,Luke Hanson,TEX,SS,1
-072bq,695579,sa3033370,Trevor Haskins,STL,SS,1
+072bq,695579,sa3033370,Trevor Haskins,STL,2B,1
 072br,695584,sa3034850,Brayden Jones,TB,RP,1
 072bs,834971,sa3069396,Alex Wallace,TB,SP,1
 072bt,675382,sa3069107,Andrew Sojka,DET,RF,1
@@ -8962,7 +8962,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 072dt,824044,sa3027851,Kade Brown,ATH,RP,1
 072dv,816095,sa3069315,Grayson Boles,KC,SP,1
 072e0,828230,sa3069243,Chase Bentley,MIL,RP,1
-072e1,829204,sa3069244,MaKale Holden,MIL,SP,1
+072e1,829204,sa3069244,MaKale Holden,MIL,RP,1
 072ec,695513,sa3069104,Drew Christo,ATL,RP,1
 072ed,824200,sa3074974,Jakob Guardado,LAA,RP,1
 072ee,812540,sa3075724,Qrey Lott,SD,CF,1
@@ -9090,7 +9090,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 072vv,837892,sa3076675,Leonardo Sevilla,ARI,SS,1
 072wh,836608,sa3075064,Fernando Graterol,CHW,1B,1
 072wi,822817,sa3076042,Jack Bowery,SEA,SP,1
-072wj,822153,sa3076340,Jeffery Heard,LAA,RF,1
+072wj,822153,sa3076340,Jeffery Heard,LAA,LF,1
 072wk,827342,sa3075042,Richard De Los Santos,COL,SS,1
 072wl,,,Daichi Ishii,(N/A),RP,
 072wm,,,Haru Matsumoto,(N/A),RP,
@@ -9144,11 +9144,11 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 0730h,837952,sa3077083,Jawel Garcia,WSH,RF,1
 0730k,837706,sa3076614,Rafeliz Lara,CLE,SS,1
 0730l,837816,sa3077788,Efrailin Caminero,ATL,SP,1
-0730m,837813,sa3077606,Geowin Gomez,ATL,SP,1
+0730m,837813,sa3077606,Geowin Gomez,ATL,RP,1
 0730n,,,Osmar Abel Torrealba,ATL,CF,
 0730o,837824,sa3075083,Jaims Martinez,CHC,SS,1
 0730p,837852,sa3076662,Johan Geraldo,CHC,SS,1
-0730q,575930,,Eduardo Gonzalez,CHC,SS,1
+0730q,575930,,Eduardo Gonzalez,CHC,3B,1
 0730r,838011,sa3076700,Franyel Almanzar,CHC,2B,1
 0730s,837848,sa3077217,Xavier Cadiz,CHC,SS,1
 0730t,,,Luis Tomas,CHC,SS,
@@ -9331,7 +9331,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 074mm,,,Cam Righi,(N/A),RF,
 074mn,828095,,Connor Hamilton,(N/A),SP,1
 074mo,,,Aiden Sims,(N/A),SP,
-074nz,833426,sa3076029,Hayden Jatczak,SF,3B,1
+074nz,833426,sa3076029,Hayden Jatczak,SF,1B,1
 074or,822275,sa3076515,Christopher Vargas,STL,CF,1
 074pf,839890,sa3077213,Tomoya Kinjo,TOR,SP,1
 074pg,812160,sa3021816,Luis Rodriguez,HOU,SP,1
@@ -9381,7 +9381,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 075f2,703103,sa3017769,Jordan Carr,HOU,RP,1
 075g8,804803,sa3076330,Zac Lampton,BAL,RP,1
 075g9,803102,sa3069032,Cooper McMurray,ATL,1B,1
-075ga,695606,sa3076028,Ty Hodge,BOS,SS,1
+075ga,695606,sa3076028,Ty Hodge,BOS,3B,1
 075gb,701520,sa3069067,Bobby Blandford,ATH,CF,1
 075gf,815528,sa3067330,Ediel Rivera,NYY,C,1
 075gg,829251,sa3067342,Arturo Flores,HOU,C,1
@@ -9557,7 +9557,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 076ai,836276,sa3076335,August Cuneo,HOU,1B,1
 076cc,837751,sa3076624,Daiyer Barboza,MIN,SS,1
 076ch,842446,sa3077565,Halton Hardy,(N/A),RP,1
-076ci,837951,sa3076679,Luis Jaquez,TEX,SS,1
+076ci,837951,sa3076679,Luis Jaquez,TEX,3B,1
 076cj,837684,sa3076603,Jeremy Suriel,ARI,CF,1
 076ck,837605,sa3076578,Ariel Reynoso,LAD,SS,1
 076cl,837821,sa3076647,Luis Fortunato,ATL,3B,1
@@ -9681,7 +9681,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 076vq,829895,sa3067785,Jesus Perez,MIA,LF,1
 076wg,,,Alonzo Alvarez,(N/A),C,
 0770l,834563,sa3068710,Hector Barroso,COL,RF,1
-0770p,837102,sa3077377,Randy Guzman,NYM,RP,1
+0770p,837102,sa3077377,Randy Guzman,NYM,SP,1
 0770q,822190,sa3077034,Manny Almonte,ARI,1B,1
 07713,837060,,Taj Marchand,TB,SS,1
 07714,,,Wyatt Hanoian,(N/A),SS,
@@ -9698,7 +9698,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 07769,837788,sa3076640,Sebastian Franeites,MIL,C,1
 0776a,824007,sa3076518,Braulio Cavero,TEX,LF,1
 0776b,825266,sa3077044,Dariel Santana,NYY,SS,1
-0776c,825392,sa3076528,Anyelo Jean,PIT,SS,1
+0776c,825392,sa3076528,Anyelo Jean,PIT,2B,1
 0776d,839312,sa3077095,Carlos Sandoval,HOU,LF,1
 0776e,837731,sa3076617,Frank Moreno,NYM,C,1
 0776f,822210,sa3076502,Cesar Lopez,NYY,C,1
