@@ -27,7 +27,7 @@ GitHub rebuilds `data/player_map.csv` every day with `scripts/refresh_players.py
 
 - **Players and Fantrax IDs** come from Fantrax's full player list.
 - **MLB IDs** come from MLB's stats site, matched on name, organization and pitcher/hitter. They drive the Baseball Savant, Baseball-Reference and Prospect Savant links.
-- **Fangraphs IDs** come from Fangraphs' stat tables, which list the MLB ID next to their own. These refresh on Mondays.
+- **Fangraphs IDs** come from Fangraphs' stat tables, which list the MLB ID next to their own. These refresh once a week.
 - If the script can't tell which of several same-name players is meant, it leaves the ID blank and the extension shows a Fangraphs name search.
 - If a rebuild looks wrong (for example, many players vanish), the old list stays. GitHub then opens an issue titled "Player list refresh needs attention", which emails you.
 

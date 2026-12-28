@@ -1,9 +1,13 @@
 """The rules that keep a link from opening the wrong player's page."""
+import datetime
 import os
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'scripts'))
+import check_links
 import refresh_players as rp
 
 
@@ -66,6 +70,44 @@ class FangraphsIds(unittest.TestCase):
         old = {'a': {'mlbId': '10', 'fgId': 'sa1'}, 'b': {'mlbId': '20', 'fgId': '1006029'}}
         result = rp.match_fangraphs_ids(fantrax, mlb, {'a': '10', 'b': '20'}, old, {}, {}, {'10': 'sa2'}, [])
         self.assertEqual(result, {'a': 'sa2', 'b': ''})
+
+
+class WeeklyRefresh(unittest.TestCase):
+    def test_due_a_week_after_the_last_one_even_if_a_run_was_skipped(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = os.path.join(folder, 'last.txt')
+            with mock.patch.object(rp, 'WEEKLY_PATH', path):
+                monday = datetime.date(2026, 12, 28)
+                self.assertTrue(rp.weekly_due(monday))
+                with open(path, 'w') as f:
+                    f.write('2026-12-28\n')
+                self.assertFalse(rp.weekly_due(monday + datetime.timedelta(6)))
+                self.assertTrue(rp.weekly_due(monday + datetime.timedelta(7)))
+                self.assertTrue(rp.weekly_due(monday + datetime.timedelta(8)))
+
+
+class LinkCheck(unittest.TestCase):
+    def run_check(self, missing):
+        """Pretend Baseball-Reference doesn't know this many of the players."""
+        asked = []
+
+        def visit(url):
+            if 'baseball-reference' not in url:
+                return 200, ''
+            asked.append(url)
+            home = 'https://www.baseball-reference.com/'
+            return 302, home if len(asked) <= missing else home + 'register/player.fcgi?id=x'
+
+        with mock.patch.object(check_links, 'visit', visit), mock.patch.object(check_links.time, 'sleep'), \
+                mock.patch('builtins.print'), mock.patch.object(check_links, 'WARNINGS_PATH', ''):
+            check_links.main()
+
+    def test_one_new_signee_is_not_a_failure(self):
+        self.run_check(missing=1)
+
+    def test_most_players_missing_is_a_failure(self):
+        with self.assertRaises(SystemExit):
+            self.run_check(missing=4)
 
 
 class SafetyChecks(unittest.TestCase):
