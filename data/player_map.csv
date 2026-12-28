@@ -1419,7 +1419,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 04lls,677945,sa3008589,Ethan Hankins,(N/A),SP,1
 04llv,672820,22896,Lenyn Sosa,(N/A),2B,
 04lo8,670351,19331,Jose Rojas,(N/A),LF,
-04loe,677578,,Carlos Rodriguez,COL,CF,1
+04loe,677578,sa3005478,Carlos Rodriguez,COL,CF,1
 04m5p,667421,,Blaine Knight,(N/A),RP,1
 04m7n,606019,19780,Esteban Quiroz,(N/A),2B,1
 04m8w,679881,24451,J.P. Martinez,(N/A),LF,1
@@ -1925,6 +1925,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 04ym4,683014,sa3008434,Richard Guasch,(N/A),RP,1
 04ym5,682656,,Sergio Campana,(N/A),RF,1
 04ymb,683493,sa3010876,William Lugo,(N/A),SS,1
+04yml,672544,,Cesar Izturis Jr.,SEA,2B,1
 04yrm,691770,sa3017559,Braylon Bishop,(N/A),CF,1
 04yrn,691503,,Yolbert Sanchez,(N/A),2B,1
 04yrs,678877,24257,Jhonkensy Noel,(N/A),1B,
@@ -10511,3 +10512,14 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 07azq,,,Camilo Gutierrez,(N/A),CF,
 07azr,,,Boni Guzman,(N/A),SS,
 07azw,,,Jeiler Blanco,(N/A),SS,
+07b07,,,Michael Malki,(N/A),SP,
+07b08,828814,,James Tronstein,(N/A),SS,1
+07b09,,,Ethan Bass,(N/A),SS,
+07b0a,,,Deacon Nelson,(N/A),2B,
+07b0b,,,Josiah Morris,(N/A),SS,
+07b0c,,,Gunner Skelton,(N/A),3B,
+07b0d,836070,,Dominic Cadiz,(N/A),1B,1
+07b0e,,,Tyler Finkbeiner,(N/A),RP,
+07b0f,,,Braxton Van Cleave,(N/A),RF,
+07b0h,,,Mikey Ryan,(N/A),SS,
+07b0i,,,Koki Yamaguchi,(N/A),RF,
