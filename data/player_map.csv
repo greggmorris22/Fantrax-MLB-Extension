@@ -226,7 +226,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 02hkd,592848,15444,Zack Weiss,(N/A),RP,1
 02hkk,592741,10855,Chasen Shreve,(N/A),RP,
 02hlw,592273,11615,Brandon Drury,(N/A),3B,
-02hma,592122,11850,Tyler Austin,(N/A),1B,
+02hma,592122,11850,Tyler Austin,NYY,1B,
 02hna,519303,11155,Elliot Soto,(N/A),SS,1
 02hnm,543482,11381,Drew Maggi,(N/A),2B,1
 02hq8,592858,14646,Rowan Wick,SF,RP,
@@ -1734,7 +1734,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 04q1b,677351,sa3017303,Ian Villers,(N/A),RP,1
 04q1h,681948,,Justin Evans,(N/A),P,1
 04q1l,662165,sa3007585,Austin Schulfer,(N/A),RP,1
-04q1u,663753,21541,Reiss Knehr,(N/A),RP,1
+04q1u,663753,21541,Reiss Knehr,CHC,RP,1
 04q1w,668873,26213,Caleb Kilian,PHI,RP,
 04q23,680769,20557,CJ Alexander,(N/A),RF,1
 04q24,680474,24488,Max Schuemann,NYY,LF,
@@ -2341,7 +2341,7 @@ fantraxId,mlbId,fgId,playerName,team,position,rookie
 052hw,673395,sa3003106,Carlos Romero,(N/A),RP,1
 052i1,682915,,Luis De La Rosa,(N/A),SP,1
 052ib,678854,sa3005775,Viandel Pena,DET,2B,1
-052ij,682445,25241,Domingo Gonzalez,(N/A),SP,1
+052ij,682445,25241,Domingo Gonzalez,PHI,SP,1
 052im,676946,20157,Matthew Batten,(N/A),3B,
 052kc,691251,27967,Andry Lara,(N/A),SP,1
 052kd,680586,,Reidy Mercado,(N/A),CF,1
