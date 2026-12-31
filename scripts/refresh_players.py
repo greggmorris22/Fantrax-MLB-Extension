@@ -13,8 +13,8 @@ blank. The extension then shows a Fangraphs name search, which is better than
 a link to the wrong person.
 
 Options:
-  --fangraphs   download from Fangraphs even if today isn't Monday
-  --deep        also look up leftover names one by one on MLB's site (also Mondays)
+  --fangraphs   download from Fangraphs even if it was done in the last week
+  --deep        also look up leftover names one by one on MLB's site (also weekly)
 """
 import collections
 import csv
@@ -33,6 +33,9 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 MAP_PATH = os.path.join(ROOT, 'data', 'player_map.csv')
 FIXES_PATH = os.path.join(ROOT, 'data', 'fangraphs_id_fixes.csv')
+# Date of the last good Fangraphs download. GitHub can start a run hours late or
+# skip it, so we go by this instead of by the day of the week.
+WEEKLY_PATH = os.path.join(ROOT, 'data', 'last_fangraphs_refresh.txt')
 WARNINGS_PATH = os.environ.get('REFRESH_WARNINGS', '')
 HEADER = ['fantraxId', 'mlbId', 'fgId', 'playerName', 'team', 'position', 'rookie']
 USER_AGENT = 'PlayerLinkerForFantrax/1.0'
@@ -447,10 +450,19 @@ def problems(rows, old_rows, dropped=()):
     return found
 
 
+def weekly_due(today):
+    try:
+        with open(WEEKLY_PATH, encoding='utf-8') as f:
+            last = datetime.date.fromisoformat(f.read().strip())
+    except (OSError, ValueError):
+        return True
+    return (today - last).days >= 7
+
+
 # ------------------------------------------------------------
 def main():
     today = datetime.datetime.now(datetime.timezone.utc).date()
-    weekly = today.weekday() == 0
+    weekly = weekly_due(today)
     old_rows = read_csv(MAP_PATH)
     old = {r['fantraxId']: r for r in old_rows}
     fixes = {r['fantraxId']: r['fgId'] for r in read_csv(FIXES_PATH)}
@@ -507,6 +519,9 @@ def main():
         writer = csv.DictWriter(f, HEADER, lineterminator='\n')
         writer.writeheader()
         writer.writerows(rows)
+    if fg_by_mlb:
+        with open(WEEKLY_PATH, 'w', encoding='utf-8') as f:
+            f.write(f'{today}\n')
     print(f'Saved {len(rows)} players.')
 
 

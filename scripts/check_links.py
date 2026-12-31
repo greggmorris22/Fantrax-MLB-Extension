@@ -2,6 +2,10 @@
 
 A site that blocks or limits GitHub's servers isn't a broken link, so only
 "page not found" answers count as failures.
+
+Baseball-Reference takes a while to add brand-new signees and sends their links
+to its home page until then. In December 2026 that was 29 of 6,965 players, so
+it only counts as a failure when most of the sample is affected.
 """
 import csv
 import os
@@ -56,7 +60,7 @@ def last_name(row):
 def main():
     with open(MAP_PATH, encoding='utf-8', newline='') as f:
         rows = [r for r in csv.DictReader(f) if r['mlbId'] and r['fgId'] and r['team'] != '(N/A)']
-    broken = []
+    broken, not_on_bbref = [], []
     for r in random.sample(rows, SAMPLE):
         slug = re.sub('[^a-z0-9]', '-', r['playerName'].lower())
         for site, (column, address) in SITES.items():
@@ -66,10 +70,14 @@ def main():
             if code in (404, 410):
                 broken.append(f"{site} has no page for {r['playerName']}: {url}")
             elif target.rstrip('/') == 'https://www.baseball-reference.com':
-                broken.append(f"{site} doesn't know {r['playerName']}: {url}")
+                not_on_bbref.append(r['playerName'])
             elif site != 'Baseball-Reference' and target and last_name(r) not in letters(target):
                 broken.append(f"{site} opens someone other than {r['playerName']}: {url} goes to {target}")
             time.sleep(1)
+    if not_on_bbref:
+        print(f"Not on Baseball-Reference yet: {', '.join(not_on_bbref)}")
+    if len(not_on_bbref) > SAMPLE / 2:
+        broken.append(f"Baseball-Reference links may have stopped working. It didn't know {', '.join(not_on_bbref)}.")
     if broken:
         if WARNINGS_PATH:
             with open(WARNINGS_PATH, 'a', encoding='utf-8') as f:
